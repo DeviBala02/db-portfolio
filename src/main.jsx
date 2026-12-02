@@ -19,7 +19,7 @@ import {
 } from 'react-icons/fi'
 import './styles.css'
 
-const githubProject = 'https://github.com/DeviBala02/LunaraWebsite'
+const githubProject = 'https://github.com/DeviBala02/Xpense.git'
 const githubProfile = 'https://github.com/DeviBala02'
 const email = 'devibalausha@gmail.com'
 
@@ -27,10 +27,10 @@ const skills = [
   ['Java', 'Core Java, OOP, Collections, Java 8/17, Streams, Multithreading'],
   ['Spring Boot', 'REST APIs, Spring Security, Data JPA, Hibernate, Validation'],
   ['Microservices', 'Service-oriented design, API integration, failure handling'],
-  ['Databases', 'MySQL, SQL, DB2, IMS, VSAM, QSAM, JDBC'],
-  ['Messaging', 'Apache Kafka and event-driven concepts'],
+  ['Databases', 'MySQL, SQL, MongoDB, JDBC'],
+  ['Messaging & Caching', 'Apache Kafka, RabbitMQ, Redis'],
   ['DevOps', 'Git, GitHub, Bitbucket, Jenkins, Maven, Gradle, Docker, Kubernetes'],
-  ['Cloud & AI', 'AWS S3, Azure AI, Generative AI'],
+  ['Cloud & AI', 'AWS, Generative AI'],
   ['Testing', 'JUnit, Mockito, Postman, Swagger / OpenAPI, SonarQube'],
 ]
 
@@ -244,14 +244,24 @@ function App() {
             <h2>Selected work & technical projects.</h2>
           </div>
           <div className="project-grid">
+            <article className="project-card">
+              <div className="project-topline"><span>Professional focus</span><FiShield /></div>
+              <h3>COBOL → Java Modernization</h3>
+              <p>
+                Enterprise modernization work focused on translating and validating legacy business logic into Java / Spring Boot
+                services while preserving functional behavior and handling transactional data.
+              </p>
+              <div className="project-tags"><span>Java</span><span>Spring Boot</span><span>DB2</span><span>Legacy Modernization</span></div>
+              <span className="project-note">10,000+ lines validated per sprint</span>
+            </article>
             <article className="project-card featured-project">
               <div className="project-topline"><span>GitHub project</span><FiGithub /></div>
-              <h3>Lunara Website</h3>
+              <h3>BudgetBee</h3>
               <p>
-                A React-based web project showcasing modern responsive UI development, component-driven design and
-                frontend implementation using technologies from my web development background.
+                Built a multi-user REST backend in Spring Boot 3 for expenses, income, budgets and savings goals. Built a responsive React (Vite) interface, installable on phones as a PWA, packaged so one Spring Boot server serves
+                the app.
               </p>
-              <div className="project-tags"><span>ReactJS</span><span>TypeScript</span><span>Tailwind CSS</span><span>Responsive UI</span></div>
+              <div className="project-tags"><span>Java</span><span>Microservices</span><span>AI</span><span>Spring Boot</span><span>React</span></div>
               <a className="project-link" href={githubProject} target="_blank" rel="noreferrer">View repository <FiExternalLink /></a>
             </article>
             <article className="project-card">
@@ -263,16 +273,6 @@ function App() {
               </p>
               <div className="project-tags"><span>Python</span><span>OpenCV</span><span>TensorFlow</span><span>Computer Vision</span></div>
               <span className="project-note">Paper: AI Virtual Mouse and Keyboard Using OpenCV</span>
-            </article>
-            <article className="project-card">
-              <div className="project-topline"><span>Professional focus</span><FiShield /></div>
-              <h3>COBOL → Java Modernization</h3>
-              <p>
-                Enterprise modernization work focused on translating and validating legacy business logic into Java / Spring Boot
-                services while preserving functional behavior and handling transactional data.
-              </p>
-              <div className="project-tags"><span>Java</span><span>Spring Boot</span><span>DB2</span><span>Legacy Modernization</span></div>
-              <span className="project-note">10,000+ lines validated per sprint</span>
             </article>
           </div>
           <div className="github-banner">
