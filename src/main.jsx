@@ -258,8 +258,8 @@ function App() {
               <div className="project-topline"><span>GitHub project</span><FiGithub /></div>
               <h3>BudgetBee</h3>
               <p>
-                Built a multi-user REST backend in Spring Boot 3 for expenses, income, budgets and savings goals. Built a responsive React (Vite) interface, installable on phones as a PWA, packaged so one Spring Boot server serves
-                the app.
+                Built a multi-user REST backend in Spring Boot 3 for expenses, income, budgets and savings goals. Integrated a local LLM (Ollama) for natural-language expense entry and coaching, with a guard that rejects AI text 
+                containing numbers not found in the database and a rule-based fallback when the model is unavailable. 
               </p>
               <div className="project-tags"><span>Java</span><span>Microservices</span><span>AI</span><span>Spring Boot</span><span>React</span></div>
               <a className="project-link" href={githubProject} target="_blank" rel="noreferrer">View repository <FiExternalLink /></a>
